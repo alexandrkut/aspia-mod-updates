@@ -1,0 +1,50 @@
+{
+    "format":  1,
+    "version":  "3.3.5.5",
+    "description":  "Apply-on-OK space editing, Shift to move a host between spaces, a pick dialog for bulk user removal, online host counts, the mod logo in the installers, and the suppression of the connection notice that works now.",
+    "path":  "https://alexandrkut.github.io/aspia-mod-updates/packages/3.3.5.5",
+    "packages":  {
+                     "client":  {
+                                    "windows":  {
+                                                    "x86_64":  [
+                                                                   {
+                                                                       "format":  "msi",
+                                                                       "file":  "aspia-client-3.3.5.5-mod-x86_64.msi",
+                                                                       "sha256":  "2b61af014a949ffc8b735ab189bb3a91d7603d9d150666fc112dfd10206265f9"
+                                                                   }
+                                                               ]
+                                                }
+                                },
+                     "host":  {
+                                  "windows":  {
+                                                  "x86_64":  [
+                                                                 {
+                                                                     "format":  "msi",
+                                                                     "file":  "aspia-host-3.3.5.5-mod-x86_64.msi",
+                                                                     "sha256":  "2a2b7700043dead3f8acff901bfbd9573e031b2208245d90e7eaffac1585c56d"
+                                                                 }
+                                                             ]
+                                              }
+                              },
+                     "router":  {
+                                    "linux":  {
+                                                  "x86_64":  [
+                                                                 {
+                                                                     "format":  "deb",
+                                                                     "file":  "aspia-router-3.3.5.5-mod-x86_64.deb",
+                                                                     "sha256":  "8f0af86c0ee45ada4bd9db325b10028da7872fa4a9f6387a7ae67b312d61df74"
+                                                                 }
+                                                             ]
+                                              },
+                                    "windows":  {
+                                                    "x86_64":  [
+                                                                   {
+                                                                       "format":  "msi",
+                                                                       "file":  "aspia-router-3.3.5.5-mod-x86_64.msi",
+                                                                       "sha256":  "9aca4078cfc5a8455dfe27ceef0f4a4a8f80f6ba875051af874cae3240165a07"
+                                                                   }
+                                                               ]
+                                                }
+                                }
+                 }
+}

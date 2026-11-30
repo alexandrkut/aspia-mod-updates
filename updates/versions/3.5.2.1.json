@@ -1,0 +1,50 @@
+{
+    "format":  1,
+    "version":  "3.5.2.1",
+    "description":  "Maintenance release on Aspia 3.5.2 with Quick Support and CLI fixes.",
+    "path":  "https://alexandrkut.github.io/aspia-mod-updates/packages/3.5.2.1",
+    "packages":  {
+                     "client":  {
+                                    "windows":  {
+                                                    "x86_64":  [
+                                                                   {
+                                                                       "format":  "msi",
+                                                                       "file":  "aspia-client-3.5.2.1-mod-x86_64.msi",
+                                                                       "sha256":  "c603e13e111761bd96a1715563f86cf490a0aa2a7352327fbfa57a3c9577ebfe"
+                                                                   }
+                                                               ]
+                                                }
+                                },
+                     "host":  {
+                                  "windows":  {
+                                                  "x86_64":  [
+                                                                 {
+                                                                     "format":  "msi",
+                                                                     "file":  "aspia-host-3.5.2.1-mod-x86_64.msi",
+                                                                     "sha256":  "e871066432120ca5b2c9958296c448bd43deae4d3b378bb6d4f640b3bd47aae8"
+                                                                 }
+                                                             ]
+                                              }
+                              },
+                     "router":  {
+                                    "linux":  {
+                                                  "x86_64":  [
+                                                                 {
+                                                                     "format":  "deb",
+                                                                     "file":  "aspia-router-3.5.2.1-mod-x86_64.deb",
+                                                                     "sha256":  "6264f8d6b958234d329a8d70408d4bdaa6868179b23bc09c0cb85a0c1a5f02f5"
+                                                                 }
+                                                             ]
+                                              },
+                                    "windows":  {
+                                                    "x86_64":  [
+                                                                   {
+                                                                       "format":  "msi",
+                                                                       "file":  "aspia-router-3.5.2.1-mod-x86_64.msi",
+                                                                       "sha256":  "feaacda7d5bcfbfc7fa529e1af5a0f22b8c5d3d5edf5e7fe0566bf687c78d61c"
+                                                                   }
+                                                               ]
+                                                }
+                                }
+                 }
+}
