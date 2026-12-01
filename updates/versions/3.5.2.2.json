@@ -1,0 +1,50 @@
+{
+    "format":  1,
+    "version":  "3.5.2.2",
+    "description":  "Update server presets: main server, GitHub Pages mirror and a custom server; the original Aspia server remains a separate button.",
+    "path":  "https://alexandrkut.github.io/aspia-mod-updates/packages/3.5.2.2",
+    "packages":  {
+                     "client":  {
+                                    "windows":  {
+                                                    "x86_64":  [
+                                                                   {
+                                                                       "format":  "msi",
+                                                                       "file":  "aspia-client-3.5.2.2-mod-x86_64.msi",
+                                                                       "sha256":  "d4369e4141c4141b4217b0ae38135e0c4798385457985a043c2eae72e892c24f"
+                                                                   }
+                                                               ]
+                                                }
+                                },
+                     "host":  {
+                                  "windows":  {
+                                                  "x86_64":  [
+                                                                 {
+                                                                     "format":  "msi",
+                                                                     "file":  "aspia-host-3.5.2.2-mod-x86_64.msi",
+                                                                     "sha256":  "322ff3031a55216be64f252985e7a35baeb623ea71ad24f45eb94eff39da9e0b"
+                                                                 }
+                                                             ]
+                                              }
+                              },
+                     "router":  {
+                                    "linux":  {
+                                                  "x86_64":  [
+                                                                 {
+                                                                     "format":  "deb",
+                                                                     "file":  "aspia-router-3.5.2.2-mod-x86_64.deb",
+                                                                     "sha256":  "093db34adc32d76fba7c94152c32593e227fcdb2e0c41ec4d5b95b25956176d4"
+                                                                 }
+                                                             ]
+                                              },
+                                    "windows":  {
+                                                    "x86_64":  [
+                                                                   {
+                                                                       "format":  "msi",
+                                                                       "file":  "aspia-router-3.5.2.2-mod-x86_64.msi",
+                                                                       "sha256":  "2d2f6b257fed4ead5b67943a226882361258552422a135450acbeedba9a49d5c"
+                                                                   }
+                                                               ]
+                                                }
+                                }
+                 }
+}
