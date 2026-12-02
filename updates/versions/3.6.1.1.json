@@ -1,0 +1,50 @@
+{
+    "format":  1,
+    "version":  "3.6.1.1",
+    "description":  "Port to Aspia 3.6.1: router-side host sorting, profiles tab, reworked keyboard input, Zenbleed diagnostic.",
+    "path":  "https://alexandrkut.github.io/aspia-mod-updates/packages/3.6.1.1",
+    "packages":  {
+                     "client":  {
+                                    "windows":  {
+                                                    "x86_64":  [
+                                                                   {
+                                                                       "format":  "msi",
+                                                                       "file":  "aspia-client-3.6.1.1-mod-x86_64.msi",
+                                                                       "sha256":  "92e9ae8c8f78d4a4a45c84006f0ee140e0221f7c214dd7053c014641aec55631"
+                                                                   }
+                                                               ]
+                                                }
+                                },
+                     "host":  {
+                                  "windows":  {
+                                                  "x86_64":  [
+                                                                 {
+                                                                     "format":  "msi",
+                                                                     "file":  "aspia-host-3.6.1.1-mod-x86_64.msi",
+                                                                     "sha256":  "fcf9b99ca64ff1eea15ba13266bb29504ccdd0cb5a605b3ba617c317705ab096"
+                                                                 }
+                                                             ]
+                                              }
+                              },
+                     "router":  {
+                                    "linux":  {
+                                                  "x86_64":  [
+                                                                 {
+                                                                     "format":  "deb",
+                                                                     "file":  "aspia-router-3.6.1.1-mod-x86_64.deb",
+                                                                     "sha256":  "67e68ae269ec9e17529629f874bfaee697ac5ed2a373b89df0ef2525fb45d3b6"
+                                                                 }
+                                                             ]
+                                              },
+                                    "windows":  {
+                                                    "x86_64":  [
+                                                                   {
+                                                                       "format":  "msi",
+                                                                       "file":  "aspia-router-3.6.1.1-mod-x86_64.msi",
+                                                                       "sha256":  "db2100f1a328b1414a5640eb87d29762182eba803953819214dc3ba2dd5ab22b"
+                                                                   }
+                                                               ]
+                                                }
+                                }
+                 }
+}
