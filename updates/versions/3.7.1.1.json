@@ -1,0 +1,50 @@
+{
+    "format":  1,
+    "version":  "3.7.1.1",
+    "description":  "Port to Aspia 3.7.1: post-quantum handshake, workspace administration, hybrid update signatures, router and relay configuration auto-fill.",
+    "path":  "https://alexandrkut.github.io/aspia-mod-updates/packages/3.7.1.1",
+    "packages":  {
+                     "client":  {
+                                    "windows":  {
+                                                    "x86_64":  [
+                                                                   {
+                                                                       "format":  "msi",
+                                                                       "file":  "aspia-client-3.7.1.1-mod-x86_64.msi",
+                                                                       "sha256":  "f5d975e930618111d885ad170715cfb6a82e9848d3af578cdad45fc3b05717a8"
+                                                                   }
+                                                               ]
+                                                }
+                                },
+                     "host":  {
+                                  "windows":  {
+                                                  "x86_64":  [
+                                                                 {
+                                                                     "format":  "msi",
+                                                                     "file":  "aspia-host-3.7.1.1-mod-x86_64.msi",
+                                                                     "sha256":  "b9e8a2aebc553ad9d18617831cad73201ab63f39877c6a00c0671979524536ab"
+                                                                 }
+                                                             ]
+                                              }
+                              },
+                     "router":  {
+                                    "linux":  {
+                                                  "x86_64":  [
+                                                                 {
+                                                                     "format":  "deb",
+                                                                     "file":  "aspia-router-3.7.1.1-mod-x86_64.deb",
+                                                                     "sha256":  "2e05d4c3336efe458fb050f879a29e829834f00ef9cc62c221489bc9feb4a29d"
+                                                                 }
+                                                             ]
+                                              },
+                                    "windows":  {
+                                                    "x86_64":  [
+                                                                   {
+                                                                       "format":  "msi",
+                                                                       "file":  "aspia-router-3.7.1.1-mod-x86_64.msi",
+                                                                       "sha256":  "f1b1adcf16c526093007fb99bfaf2526e766bd5fd90e2ace022b645aa4ab633b"
+                                                                   }
+                                                               ]
+                                                }
+                                }
+                 }
+}
