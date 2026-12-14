@@ -1,0 +1,60 @@
+{
+    "format":  1,
+    "version":  "3.8.3.1",
+    "channel":  "stable",
+    "description":  "Aspia 3.8.3 based release with the Nespia branding, nespia package names, alias executables and the update transport of 3.8.3.",
+    "path":  "https://alexandrkut.github.io/aspia-mod-updates/packages/3.8.3.1",
+    "packages":  {
+                     "client":  {
+                                    "android":  {
+                                                    "arm64":  [
+                                                                  {
+                                                                      "format":  "apk",
+                                                                      "file":  "nespia-client-3.8.3.1-android-arm64.apk",
+                                                                      "sha256":  "48c3c0e7fc73f0c76584ec2443fec0e0002772410b87c9495ae3940e6fff1656"
+                                                                  }
+                                                              ]
+                                                },
+                                    "windows":  {
+                                                    "x86_64":  [
+                                                                   {
+                                                                       "format":  "msi",
+                                                                       "file":  "nespia-client-3.8.3.1-x86_64.msi",
+                                                                       "sha256":  "b4f515fab68423f18219063e6d44e90a416012b350e3a1adc5cd00650fbbb4bd"
+                                                                   }
+                                                               ]
+                                                }
+                                },
+                     "host":  {
+                                  "windows":  {
+                                                  "x86_64":  [
+                                                                 {
+                                                                     "format":  "msi",
+                                                                     "file":  "nespia-host-3.8.3.1-x86_64.msi",
+                                                                     "sha256":  "1887693dbed55cf4529a4d7493a5d03f8983ead257ec97e1442694716fa1b41c"
+                                                                 }
+                                                             ]
+                                              }
+                              },
+                     "router":  {
+                                    "linux":  {
+                                                  "x86_64":  [
+                                                                 {
+                                                                     "format":  "deb",
+                                                                     "file":  "nespia-router-3.8.3.1-x86_64.deb",
+                                                                     "sha256":  "fa45e28e4ef7ce60cd490902671bf3af44c522a4710cf2203680010fe4a13cf9"
+                                                                 }
+                                                             ]
+                                              },
+                                    "windows":  {
+                                                    "x86_64":  [
+                                                                   {
+                                                                       "format":  "msi",
+                                                                       "file":  "nespia-router-3.8.3.1-x86_64.msi",
+                                                                       "sha256":  "b09035d5e73e541b37170dff6ecf7d9b00f6c8ab5726409ed8efd0599f46ca08"
+                                                                   }
+                                                               ]
+                                                }
+                                }
+                 }
+}
